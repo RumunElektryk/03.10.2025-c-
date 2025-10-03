@@ -1,0 +1,6 @@
+C:\Users\szymo\RiderProjects\Zad2\Zad2\bin\Debug\Zad2.exe
+C:\Users\szymo\RiderProjects\Zad2\Zad2\bin\Debug\Zad2.pdb
+C:\Users\szymo\RiderProjects\Zad2\Zad2\obj\Debug\Zad2.csproj.AssemblyReference.cache
+C:\Users\szymo\RiderProjects\Zad2\Zad2\obj\Debug\Zad2.csproj.CoreCompileInputs.cache
+C:\Users\szymo\RiderProjects\Zad2\Zad2\obj\Debug\Zad2.exe
+C:\Users\szymo\RiderProjects\Zad2\Zad2\obj\Debug\Zad2.pdb

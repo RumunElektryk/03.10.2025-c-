@@ -1,0 +1,6 @@
+C:\Users\szymo\RiderProjects\ConsoleApplication1\Pierwszy projekt\bin\Debug\Pierwszy_projekt.exe
+C:\Users\szymo\RiderProjects\ConsoleApplication1\Pierwszy projekt\bin\Debug\Pierwszy_projekt.pdb
+C:\Users\szymo\RiderProjects\ConsoleApplication1\Pierwszy projekt\obj\Debug\Pierwszy projekt.csproj.AssemblyReference.cache
+C:\Users\szymo\RiderProjects\ConsoleApplication1\Pierwszy projekt\obj\Debug\Pierwszy projekt.csproj.CoreCompileInputs.cache
+C:\Users\szymo\RiderProjects\ConsoleApplication1\Pierwszy projekt\obj\Debug\Pierwszy_projekt.exe
+C:\Users\szymo\RiderProjects\ConsoleApplication1\Pierwszy projekt\obj\Debug\Pierwszy_projekt.pdb
